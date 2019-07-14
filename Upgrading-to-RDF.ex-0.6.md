@@ -1,5 +1,3 @@
-# Upgrading to RDF.ex 0.6
-
 ### `RDF.Graph.new` and `RDF.Dataset.new`
 
 The arguments of the constructor functions of `RDF.Graph` and `RDF.Dataset` have changed. They now take the name of the graph resp. dataset as a `name` option. So, for example this
