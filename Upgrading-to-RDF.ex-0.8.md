@@ -1,4 +1,4 @@
-RDF literals and their datatypes were completely redesigned in RDF.ex 0.8. For an introduction on how literals work now, read the updated [page on literals in the guide](https://rdf-elixir.dev/rdf-ex/literals.html). 
+RDF literals and their datatypes were completely redesigned in RDF.ex 0.8. For an introduction on how literals work now, read the updated [page on literals in the guide](https://rdf-elixir.dev/rdf-ex/literals.html) and for a complete list of the changes, the [CHANGELOG](https://github.com/rdf-elixir/rdf-ex/blob/master/CHANGELOG.md).
 
 
 ### Moved datatype constructor functions and modules
@@ -89,4 +89,4 @@ Also, the `language` option on `RDF.Literal.new/2` is no longer ignored if it's 
 so this either produces an invalid `RDF.LangString` now or, if another `datatype` is provided will
 fail with an `ArgumentError`.
 
-These should fix most issues after an upgrade. If your code still not compiles or works after that, please refer to the [CHANGELOG]([https://github.com/marcelotto/rdf-ex/blob/master/CHANGELOG.md](https://github.com/marcelotto/rdf-ex/blob/master/CHANGELOG.md)) for other smaller changes or raise an issue.
+These should fix most issues after an upgrade. If your code still not compiles or works after that, please refer to the [CHANGELOG](https://github.com/rdf-elixir/rdf-ex/blob/master/CHANGELOG.md) for other smaller changes or raise an issue.
