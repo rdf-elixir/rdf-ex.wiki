@@ -13,4 +13,4 @@ dataset
 |> RDF.Turtle.to_string()
 ```
 
-This also affects the SPARQL.Client when used with RDF.ex 0.10. You can no longer pass `RDF.Dataset`s to the update functions, but have to convert them to `RDF.Graph`s before.
+This change affects the SPARQL.Client, which needs to be upgraded to handle `RDF.Dataset`s on the `SPARQL.Client.insert_data/3` and `SPARQL.Client.delete_data/3` functions.
