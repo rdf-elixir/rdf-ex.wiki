@@ -13,4 +13,4 @@ dataset
 |> RDF.Turtle.to_string()
 ```
 
-This change affects the SPARQL.Client, which needs to be upgraded to handle `RDF.Dataset`s on the `SPARQL.Client.insert_data/3` and `SPARQL.Client.delete_data/3` functions.
+This change affects the SPARQL.Client, which needs to be upgraded to v0.4 to handle `RDF.Dataset`s on the `SPARQL.Client.insert_data/3` and `SPARQL.Client.delete_data/3` functions.
